@@ -1,0 +1,6 @@
+WHENEVER SQLERROR EXIT SQL.SQLCODE ROLLBACK
+@@01_tables.sql
+@@02_load.sql
+@@03_views.sql
+@@04_queries.sql
+WHENEVER SQLERROR CONTINUE
